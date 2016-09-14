@@ -23,7 +23,7 @@ wyproxy daemon stopped successfully
 运行socks5服务, 监听1081端口   
    
 ```bash
-python wyproxy.py -p 1081 -m socks5 -pid /tmp/1081.pid -d
+$ python wyproxy.py -p 1081 -m socks5 -pid /tmp/1081.pid -d
 wyproxy daemon starting...
 wyProxy daemon started successfully 
 2016-09-14 17:11:27,564 [INFO] wyproxy is starting...
